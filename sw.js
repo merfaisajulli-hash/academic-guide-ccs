@@ -1,5 +1,5 @@
-const CACHE = "msu-guide-v2";
-const FILES = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png"];
+const CACHE = "msu-guide-v6";
+const FILES = ["./", "index.html", "manifest.json", "icon-192.png", "icon-512.png", "banner.jpg", "logo.png"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)));
